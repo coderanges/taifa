@@ -1,0 +1,510 @@
+{
+  "chunks": [
+    {
+      "rendered": true,
+      "initial": false,
+      "entry": false,
+      "recorded": false,
+      "reason": "split chunk (cache group: defaultVendors)",
+      "size": 3509154,
+      "sizes": {
+        "javascript": 3509154
+      },
+      "names": [],
+      "idHints": [
+        "vendors"
+      ],
+      "runtime": [
+        "@kenyaemr/esm-stock-management-app"
+      ],
+      "files": [
+        "26.js"
+      ],
+      "auxiliaryFiles": [
+        "26.js.map"
+      ],
+      "hash": "680c83eb143ac4e2",
+      "childrenByOrder": {}
+    },
+    {
+      "rendered": true,
+      "initial": false,
+      "entry": false,
+      "recorded": false,
+      "reason": "reused as split chunk (cache group: defaultVendors)",
+      "size": 25608,
+      "sizes": {
+        "javascript": 25608
+      },
+      "names": [],
+      "idHints": [
+        "vendors"
+      ],
+      "runtime": [
+        "@kenyaemr/esm-stock-management-app",
+        "main"
+      ],
+      "files": [
+        "46.js"
+      ],
+      "auxiliaryFiles": [
+        "46.js.map"
+      ],
+      "hash": "3d328ff09a87a26c",
+      "childrenByOrder": {}
+    },
+    {
+      "rendered": true,
+      "initial": true,
+      "entry": true,
+      "recorded": false,
+      "size": 5444195,
+      "sizes": {
+        "consume-shared": 252,
+        "javascript": 5422241,
+        "share-init": 252,
+        "runtime": 21450
+      },
+      "names": [
+        "main"
+      ],
+      "idHints": [],
+      "runtime": [
+        "main"
+      ],
+      "files": [
+        "main.js"
+      ],
+      "auxiliaryFiles": [
+        "main.js.map"
+      ],
+      "hash": "ac5a744a78f3abbc",
+      "childrenByOrder": {}
+    },
+    {
+      "rendered": true,
+      "initial": false,
+      "entry": false,
+      "recorded": false,
+      "size": 7694,
+      "sizes": {
+        "javascript": 7694
+      },
+      "names": [],
+      "idHints": [],
+      "runtime": [
+        "@kenyaemr/esm-stock-management-app",
+        "main"
+      ],
+      "files": [
+        "271.js"
+      ],
+      "auxiliaryFiles": [],
+      "hash": "06968a358aa8aa62",
+      "childrenByOrder": {}
+    },
+    {
+      "rendered": true,
+      "initial": false,
+      "entry": false,
+      "recorded": false,
+      "size": 7103,
+      "sizes": {
+        "javascript": 7103
+      },
+      "names": [],
+      "idHints": [],
+      "runtime": [
+        "@kenyaemr/esm-stock-management-app",
+        "main"
+      ],
+      "files": [
+        "294.js"
+      ],
+      "auxiliaryFiles": [
+        "294.js.map"
+      ],
+      "hash": "d7e05e97ab2229c9",
+      "childrenByOrder": {}
+    },
+    {
+      "rendered": true,
+      "initial": false,
+      "entry": false,
+      "recorded": false,
+      "size": 12770,
+      "sizes": {
+        "javascript": 12770
+      },
+      "names": [],
+      "idHints": [],
+      "runtime": [
+        "@kenyaemr/esm-stock-management-app",
+        "main"
+      ],
+      "files": [
+        "319.js"
+      ],
+      "auxiliaryFiles": [],
+      "hash": "ed4af92aa23888f7",
+      "childrenByOrder": {}
+    },
+    {
+      "rendered": true,
+      "initial": true,
+      "entry": true,
+      "recorded": false,
+      "size": 21358,
+      "sizes": {
+        "javascript": 42,
+        "share-init": 252,
+        "runtime": 21064
+      },
+      "names": [
+        "@kenyaemr/esm-stock-management-app"
+      ],
+      "idHints": [],
+      "runtime": [
+        "@kenyaemr/esm-stock-management-app"
+      ],
+      "files": [
+        "kenyaemr-esm-stock-management-app.js"
+      ],
+      "auxiliaryFiles": [
+        "kenyaemr-esm-stock-management-app.js.map"
+      ],
+      "hash": "31be230f844ce7b6",
+      "childrenByOrder": {}
+    },
+    {
+      "rendered": true,
+      "initial": false,
+      "entry": false,
+      "recorded": false,
+      "size": 10604,
+      "sizes": {
+        "javascript": 10604
+      },
+      "names": [],
+      "idHints": [],
+      "runtime": [
+        "@kenyaemr/esm-stock-management-app",
+        "main"
+      ],
+      "files": [
+        "460.js"
+      ],
+      "auxiliaryFiles": [],
+      "hash": "984a1e8edafee0a3",
+      "childrenByOrder": {}
+    },
+    {
+      "rendered": true,
+      "initial": false,
+      "entry": false,
+      "recorded": false,
+      "size": 7160,
+      "sizes": {
+        "javascript": 7160
+      },
+      "names": [],
+      "idHints": [],
+      "runtime": [
+        "@kenyaemr/esm-stock-management-app",
+        "main"
+      ],
+      "files": [
+        "484.js"
+      ],
+      "auxiliaryFiles": [
+        "484.js.map"
+      ],
+      "hash": "c01ad0451a0c4c29",
+      "childrenByOrder": {}
+    },
+    {
+      "rendered": true,
+      "initial": false,
+      "entry": false,
+      "recorded": false,
+      "size": 1775764,
+      "sizes": {
+        "javascript": 1775554,
+        "consume-shared": 210
+      },
+      "names": [],
+      "idHints": [],
+      "runtime": [
+        "@kenyaemr/esm-stock-management-app"
+      ],
+      "files": [
+        "559.js"
+      ],
+      "auxiliaryFiles": [
+        "559.js.map"
+      ],
+      "hash": "873ca31705481306",
+      "childrenByOrder": {}
+    },
+    {
+      "rendered": true,
+      "initial": false,
+      "entry": false,
+      "recorded": false,
+      "size": 10901,
+      "sizes": {
+        "javascript": 10901
+      },
+      "names": [],
+      "idHints": [],
+      "runtime": [
+        "@kenyaemr/esm-stock-management-app",
+        "main"
+      ],
+      "files": [
+        "574.js"
+      ],
+      "auxiliaryFiles": [],
+      "hash": "d9eb643e98c39a63",
+      "childrenByOrder": {}
+    },
+    {
+      "rendered": true,
+      "initial": false,
+      "entry": false,
+      "recorded": false,
+      "size": 40067,
+      "sizes": {
+        "javascript": 40067
+      },
+      "names": [],
+      "idHints": [],
+      "runtime": [
+        "@kenyaemr/esm-stock-management-app",
+        "main"
+      ],
+      "files": [
+        "629.js"
+      ],
+      "auxiliaryFiles": [
+        "629.js.map"
+      ],
+      "hash": "354659191d35a480",
+      "childrenByOrder": {}
+    },
+    {
+      "rendered": false,
+      "initial": false,
+      "entry": false,
+      "recorded": false,
+      "reason": "reused as split chunk (cache group: default)",
+      "size": 42,
+      "sizes": {
+        "consume-shared": 42
+      },
+      "names": [],
+      "idHints": [],
+      "runtime": [
+        "@kenyaemr/esm-stock-management-app",
+        "main"
+      ],
+      "files": [],
+      "auxiliaryFiles": [],
+      "hash": "9284e592a3b6f3d4",
+      "childrenByOrder": {}
+    },
+    {
+      "rendered": true,
+      "initial": false,
+      "entry": false,
+      "recorded": false,
+      "size": 39719,
+      "sizes": {
+        "javascript": 39719
+      },
+      "names": [],
+      "idHints": [],
+      "runtime": [
+        "@kenyaemr/esm-stock-management-app",
+        "main"
+      ],
+      "files": [
+        "707.js"
+      ],
+      "auxiliaryFiles": [
+        "707.js.map"
+      ],
+      "hash": "ba68eb4381419fe6",
+      "childrenByOrder": {}
+    },
+    {
+      "rendered": true,
+      "initial": false,
+      "entry": false,
+      "recorded": false,
+      "size": 12879,
+      "sizes": {
+        "javascript": 12879
+      },
+      "names": [],
+      "idHints": [],
+      "runtime": [
+        "@kenyaemr/esm-stock-management-app",
+        "main"
+      ],
+      "files": [
+        "757.js"
+      ],
+      "auxiliaryFiles": [],
+      "hash": "acbe0fe9184248d6",
+      "childrenByOrder": {}
+    },
+    {
+      "rendered": true,
+      "initial": false,
+      "entry": false,
+      "recorded": false,
+      "reason": "reused as split chunk (cache group: defaultVendors)",
+      "size": 278229,
+      "sizes": {
+        "javascript": 278229
+      },
+      "names": [],
+      "idHints": [
+        "vendors"
+      ],
+      "runtime": [
+        "@kenyaemr/esm-stock-management-app",
+        "main"
+      ],
+      "files": [
+        "764.js"
+      ],
+      "auxiliaryFiles": [
+        "764.js.map"
+      ],
+      "hash": "aaab636557a38339",
+      "childrenByOrder": {}
+    },
+    {
+      "rendered": true,
+      "initial": false,
+      "entry": false,
+      "recorded": false,
+      "size": 9611,
+      "sizes": {
+        "javascript": 9611
+      },
+      "names": [],
+      "idHints": [],
+      "runtime": [
+        "@kenyaemr/esm-stock-management-app",
+        "main"
+      ],
+      "files": [
+        "788.js"
+      ],
+      "auxiliaryFiles": [],
+      "hash": "eb20d336882639c6",
+      "childrenByOrder": {}
+    },
+    {
+      "rendered": true,
+      "initial": false,
+      "entry": false,
+      "recorded": false,
+      "reason": "reused as split chunk (cache group: defaultVendors)",
+      "size": 3458266,
+      "sizes": {
+        "javascript": 3458266
+      },
+      "names": [],
+      "idHints": [
+        "vendors"
+      ],
+      "runtime": [
+        "@kenyaemr/esm-stock-management-app",
+        "main"
+      ],
+      "files": [
+        "793.js"
+      ],
+      "auxiliaryFiles": [
+        "793.js.map"
+      ],
+      "hash": "34ddd31ec8487e5c",
+      "childrenByOrder": {}
+    },
+    {
+      "rendered": true,
+      "initial": false,
+      "entry": false,
+      "recorded": false,
+      "size": 11294,
+      "sizes": {
+        "javascript": 11294
+      },
+      "names": [],
+      "idHints": [],
+      "runtime": [
+        "@kenyaemr/esm-stock-management-app",
+        "main"
+      ],
+      "files": [
+        "807.js"
+      ],
+      "auxiliaryFiles": [],
+      "hash": "79fd3041c7b01808",
+      "childrenByOrder": {}
+    },
+    {
+      "rendered": true,
+      "initial": false,
+      "entry": false,
+      "recorded": false,
+      "size": 10017,
+      "sizes": {
+        "javascript": 10017
+      },
+      "names": [],
+      "idHints": [],
+      "runtime": [
+        "@kenyaemr/esm-stock-management-app",
+        "main"
+      ],
+      "files": [
+        "833.js"
+      ],
+      "auxiliaryFiles": [],
+      "hash": "15fc53c4f1244412",
+      "childrenByOrder": {}
+    },
+    {
+      "rendered": true,
+      "initial": false,
+      "entry": false,
+      "recorded": false,
+      "reason": "split chunk (cache group: defaultVendors)",
+      "size": 137533,
+      "sizes": {
+        "javascript": 137533
+      },
+      "names": [],
+      "idHints": [
+        "vendors"
+      ],
+      "runtime": [
+        "@kenyaemr/esm-stock-management-app",
+        "main"
+      ],
+      "files": [
+        "935.js"
+      ],
+      "auxiliaryFiles": [
+        "935.js.map"
+      ],
+      "hash": "17b03432e269ced3",
+      "childrenByOrder": {}
+    }
+  ]
+}

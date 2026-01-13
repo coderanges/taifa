@@ -1,0 +1,1 @@
+"use strict";(globalThis.webpackChunk_kenyaemr_esm_bed_management_app=globalThis.webpackChunk_kenyaemr_esm_bed_management_app||[]).push([[574],{3574:e=>{e.exports=JSON.parse('{"bedManagement":"Bed Management","headTitle":"","home":"Home","manageBed":"Manage Beds","wardType":""}')}}]);

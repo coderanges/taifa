@@ -1,0 +1,1 @@
+"use strict";(globalThis.webpackChunk_kenyaemr_esm_version_app=globalThis.webpackChunk_kenyaemr_esm_version_app||[]).push([[574],{574:e=>{e.exports=JSON.parse('{"systemInfo":"System Info"}')}}]);

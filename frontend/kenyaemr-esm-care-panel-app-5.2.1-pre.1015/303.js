@@ -1,0 +1,1 @@
+"use strict";(globalThis.webpackChunk_kenyaemr_esm_care_panel_app=globalThis.webpackChunk_kenyaemr_esm_care_panel_app||[]).push([[303,152],{2303:(e,a,l)=>{l.r(a),l.d(a,{default:()=>_,immutable:()=>t});var n=l(3255),r=l(3325);const t=e=>(a,l,n)=>(n.revalidateOnFocus=!1,n.revalidateIfStale=!1,n.revalidateOnReconnect=!1,e(a,l,n)),_=(0,r.withMiddleware)(n.ZP,t)}}]);

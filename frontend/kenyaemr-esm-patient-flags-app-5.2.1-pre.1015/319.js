@@ -1,0 +1,1 @@
+"use strict";(globalThis.webpackChunk_kenyaemr_esm_patient_flags_app=globalThis.webpackChunk_kenyaemr_esm_patient_flags_app||[]).push([[319],{8319:a=>{a.exports=JSON.parse('{"searchForPatient":"Buscar un paciente","clearSearch":"Dégager"}')}}]);

@@ -1,0 +1,808 @@
+{
+  "chunks": [
+    {
+      "rendered": true,
+      "initial": false,
+      "entry": false,
+      "recorded": false,
+      "reason": "split chunk (cache group: defaultVendors)",
+      "size": 141446,
+      "sizes": {
+        "javascript": 141446
+      },
+      "names": [],
+      "idHints": [
+        "vendors"
+      ],
+      "runtime": [
+        "@openmrs/esm-laboratory-app",
+        "main"
+      ],
+      "files": [
+        "16.js"
+      ],
+      "auxiliaryFiles": [
+        "16.js.map"
+      ],
+      "hash": "169bd6e65ec57ab9",
+      "childrenByOrder": {}
+    },
+    {
+      "rendered": true,
+      "initial": false,
+      "entry": false,
+      "recorded": false,
+      "reason": "split chunk (cache group: defaultVendors)",
+      "size": 237212,
+      "sizes": {
+        "javascript": 237212
+      },
+      "names": [],
+      "idHints": [
+        "vendors"
+      ],
+      "runtime": [
+        "@openmrs/esm-laboratory-app",
+        "main"
+      ],
+      "files": [
+        "64.js"
+      ],
+      "auxiliaryFiles": [
+        "64.js.map"
+      ],
+      "hash": "600836c28ace49a1",
+      "childrenByOrder": {}
+    },
+    {
+      "rendered": true,
+      "initial": false,
+      "entry": false,
+      "recorded": false,
+      "size": 464,
+      "sizes": {
+        "javascript": 464
+      },
+      "names": [],
+      "idHints": [],
+      "runtime": [
+        "@openmrs/esm-laboratory-app",
+        "main"
+      ],
+      "files": [
+        "92.js"
+      ],
+      "auxiliaryFiles": [
+        "92.js.map"
+      ],
+      "hash": "06b5603c2a5b99fd",
+      "childrenByOrder": {}
+    },
+    {
+      "rendered": true,
+      "initial": false,
+      "entry": false,
+      "recorded": false,
+      "size": 2189,
+      "sizes": {
+        "javascript": 2189
+      },
+      "names": [],
+      "idHints": [],
+      "runtime": [
+        "@openmrs/esm-laboratory-app",
+        "main"
+      ],
+      "files": [
+        "136.js"
+      ],
+      "auxiliaryFiles": [],
+      "hash": "d2d52aca8e3dca55",
+      "childrenByOrder": {}
+    },
+    {
+      "rendered": true,
+      "initial": false,
+      "entry": false,
+      "recorded": false,
+      "size": 44892,
+      "sizes": {
+        "javascript": 44892
+      },
+      "names": [],
+      "idHints": [],
+      "runtime": [
+        "@openmrs/esm-laboratory-app",
+        "main"
+      ],
+      "files": [
+        "172.js"
+      ],
+      "auxiliaryFiles": [
+        "172.js.map"
+      ],
+      "hash": "d02875582e8a4a79",
+      "childrenByOrder": {}
+    },
+    {
+      "rendered": true,
+      "initial": false,
+      "entry": false,
+      "recorded": false,
+      "size": 103818,
+      "sizes": {
+        "javascript": 103650,
+        "consume-shared": 168
+      },
+      "names": [],
+      "idHints": [],
+      "runtime": [
+        "@openmrs/esm-laboratory-app"
+      ],
+      "files": [
+        "196.js"
+      ],
+      "auxiliaryFiles": [
+        "196.js.map"
+      ],
+      "hash": "eaee986fec3d6d43",
+      "childrenByOrder": {}
+    },
+    {
+      "rendered": false,
+      "initial": false,
+      "entry": false,
+      "recorded": false,
+      "reason": "reused as split chunk (cache group: default)",
+      "size": 42,
+      "sizes": {
+        "consume-shared": 42
+      },
+      "names": [],
+      "idHints": [],
+      "runtime": [
+        "@openmrs/esm-laboratory-app",
+        "main"
+      ],
+      "files": [],
+      "auxiliaryFiles": [],
+      "hash": "86ac59d69b71c053",
+      "childrenByOrder": {}
+    },
+    {
+      "rendered": true,
+      "initial": false,
+      "entry": false,
+      "recorded": false,
+      "size": 3512,
+      "sizes": {
+        "javascript": 3512
+      },
+      "names": [],
+      "idHints": [],
+      "runtime": [
+        "@openmrs/esm-laboratory-app",
+        "main"
+      ],
+      "files": [
+        "264.js"
+      ],
+      "auxiliaryFiles": [
+        "264.js.map"
+      ],
+      "hash": "16afa46d6c088fa4",
+      "childrenByOrder": {}
+    },
+    {
+      "rendered": true,
+      "initial": false,
+      "entry": false,
+      "recorded": false,
+      "reason": "split chunk (cache group: defaultVendors)",
+      "size": 2596643,
+      "sizes": {
+        "javascript": 2596643
+      },
+      "names": [],
+      "idHints": [
+        "vendors"
+      ],
+      "runtime": [
+        "@openmrs/esm-laboratory-app"
+      ],
+      "files": [
+        "292.js"
+      ],
+      "auxiliaryFiles": [
+        "292.js.map"
+      ],
+      "hash": "16498881b3ac15fe",
+      "childrenByOrder": {}
+    },
+    {
+      "rendered": true,
+      "initial": false,
+      "entry": false,
+      "recorded": false,
+      "reason": "split chunk (cache group: default)",
+      "size": 38532,
+      "sizes": {
+        "javascript": 38532
+      },
+      "names": [],
+      "idHints": [],
+      "runtime": [
+        "@openmrs/esm-laboratory-app",
+        "main"
+      ],
+      "files": [
+        "295.js"
+      ],
+      "auxiliaryFiles": [
+        "295.js.map"
+      ],
+      "hash": "2bda5b987bd5ad9e",
+      "childrenByOrder": {}
+    },
+    {
+      "rendered": true,
+      "initial": false,
+      "entry": false,
+      "recorded": false,
+      "reason": "split chunk (cache group: defaultVendors)",
+      "size": 78992,
+      "sizes": {
+        "javascript": 78992
+      },
+      "names": [],
+      "idHints": [
+        "vendors"
+      ],
+      "runtime": [
+        "@openmrs/esm-laboratory-app",
+        "main"
+      ],
+      "files": [
+        "304.js"
+      ],
+      "auxiliaryFiles": [
+        "304.js.map"
+      ],
+      "hash": "263a08e589280809",
+      "childrenByOrder": {}
+    },
+    {
+      "rendered": true,
+      "initial": false,
+      "entry": false,
+      "recorded": false,
+      "size": 683,
+      "sizes": {
+        "javascript": 683
+      },
+      "names": [],
+      "idHints": [],
+      "runtime": [
+        "@openmrs/esm-laboratory-app",
+        "main"
+      ],
+      "files": [
+        "328.js"
+      ],
+      "auxiliaryFiles": [
+        "328.js.map"
+      ],
+      "hash": "6c5b3c94031d5887",
+      "childrenByOrder": {}
+    },
+    {
+      "rendered": true,
+      "initial": false,
+      "entry": false,
+      "recorded": false,
+      "size": 620,
+      "sizes": {
+        "javascript": 620
+      },
+      "names": [],
+      "idHints": [],
+      "runtime": [
+        "@openmrs/esm-laboratory-app",
+        "main"
+      ],
+      "files": [
+        "344.js"
+      ],
+      "auxiliaryFiles": [
+        "344.js.map"
+      ],
+      "hash": "8848dc90b56acad7",
+      "childrenByOrder": {}
+    },
+    {
+      "rendered": true,
+      "initial": false,
+      "entry": false,
+      "recorded": false,
+      "size": 9917,
+      "sizes": {
+        "javascript": 9917
+      },
+      "names": [],
+      "idHints": [],
+      "runtime": [
+        "@openmrs/esm-laboratory-app",
+        "main"
+      ],
+      "files": [
+        "400.js"
+      ],
+      "auxiliaryFiles": [
+        "400.js.map"
+      ],
+      "hash": "a435e1d6b0be3b63",
+      "childrenByOrder": {}
+    },
+    {
+      "rendered": true,
+      "initial": true,
+      "entry": true,
+      "recorded": false,
+      "size": 21251,
+      "sizes": {
+        "javascript": 42,
+        "share-init": 210,
+        "runtime": 20999
+      },
+      "names": [
+        "@openmrs/esm-laboratory-app"
+      ],
+      "idHints": [],
+      "runtime": [
+        "@openmrs/esm-laboratory-app"
+      ],
+      "files": [
+        "openmrs-esm-laboratory-app.js"
+      ],
+      "auxiliaryFiles": [
+        "openmrs-esm-laboratory-app.js.map"
+      ],
+      "hash": "df1617304dd28719",
+      "childrenByOrder": {}
+    },
+    {
+      "rendered": true,
+      "initial": false,
+      "entry": false,
+      "recorded": false,
+      "reason": "reused as split chunk (cache group: defaultVendors)",
+      "size": 403428,
+      "sizes": {
+        "javascript": 403428
+      },
+      "names": [],
+      "idHints": [
+        "vendors"
+      ],
+      "runtime": [
+        "@openmrs/esm-laboratory-app",
+        "main"
+      ],
+      "files": [
+        "436.js"
+      ],
+      "auxiliaryFiles": [
+        "436.js.map"
+      ],
+      "hash": "36cdcee17459d8bf",
+      "childrenByOrder": {}
+    },
+    {
+      "rendered": true,
+      "initial": false,
+      "entry": false,
+      "recorded": false,
+      "size": 2192,
+      "sizes": {
+        "javascript": 2192
+      },
+      "names": [],
+      "idHints": [],
+      "runtime": [
+        "@openmrs/esm-laboratory-app",
+        "main"
+      ],
+      "files": [
+        "464.js"
+      ],
+      "auxiliaryFiles": [],
+      "hash": "115120b82f36d309",
+      "childrenByOrder": {}
+    },
+    {
+      "rendered": true,
+      "initial": false,
+      "entry": false,
+      "recorded": false,
+      "size": 650,
+      "sizes": {
+        "javascript": 650
+      },
+      "names": [],
+      "idHints": [],
+      "runtime": [
+        "@openmrs/esm-laboratory-app",
+        "main"
+      ],
+      "files": [
+        "480.js"
+      ],
+      "auxiliaryFiles": [
+        "480.js.map"
+      ],
+      "hash": "00b7d875736ea59a",
+      "childrenByOrder": {}
+    },
+    {
+      "rendered": true,
+      "initial": false,
+      "entry": false,
+      "recorded": false,
+      "size": 2190,
+      "sizes": {
+        "javascript": 2190
+      },
+      "names": [],
+      "idHints": [],
+      "runtime": [
+        "@openmrs/esm-laboratory-app",
+        "main"
+      ],
+      "files": [
+        "504.js"
+      ],
+      "auxiliaryFiles": [],
+      "hash": "a3ef88825956221b",
+      "childrenByOrder": {}
+    },
+    {
+      "rendered": true,
+      "initial": false,
+      "entry": false,
+      "recorded": false,
+      "size": 49004,
+      "sizes": {
+        "javascript": 49004
+      },
+      "names": [],
+      "idHints": [],
+      "runtime": [
+        "@openmrs/esm-laboratory-app",
+        "main"
+      ],
+      "files": [
+        "540.js"
+      ],
+      "auxiliaryFiles": [
+        "540.js.map"
+      ],
+      "hash": "a8f97ba0bb0513d6",
+      "childrenByOrder": {}
+    },
+    {
+      "rendered": true,
+      "initial": false,
+      "entry": false,
+      "recorded": false,
+      "size": 45265,
+      "sizes": {
+        "javascript": 45265
+      },
+      "names": [],
+      "idHints": [],
+      "runtime": [
+        "@openmrs/esm-laboratory-app",
+        "main"
+      ],
+      "files": [
+        "552.js"
+      ],
+      "auxiliaryFiles": [
+        "552.js.map"
+      ],
+      "hash": "f08dd7cb46b5ccef",
+      "childrenByOrder": {}
+    },
+    {
+      "rendered": true,
+      "initial": true,
+      "entry": true,
+      "recorded": false,
+      "size": 2959313,
+      "sizes": {
+        "consume-shared": 210,
+        "javascript": 2937505,
+        "share-init": 210,
+        "runtime": 21388
+      },
+      "names": [
+        "main"
+      ],
+      "idHints": [],
+      "runtime": [
+        "main"
+      ],
+      "files": [
+        "main.js"
+      ],
+      "auxiliaryFiles": [
+        "main.js.map"
+      ],
+      "hash": "78f6196b1b084661",
+      "childrenByOrder": {}
+    },
+    {
+      "rendered": true,
+      "initial": false,
+      "entry": false,
+      "recorded": false,
+      "size": 3453,
+      "sizes": {
+        "javascript": 3453
+      },
+      "names": [],
+      "idHints": [],
+      "runtime": [
+        "@openmrs/esm-laboratory-app",
+        "main"
+      ],
+      "files": [
+        "636.js"
+      ],
+      "auxiliaryFiles": [
+        "636.js.map"
+      ],
+      "hash": "5552d6404642b46e",
+      "childrenByOrder": {}
+    },
+    {
+      "rendered": true,
+      "initial": false,
+      "entry": false,
+      "recorded": false,
+      "size": 17926,
+      "sizes": {
+        "javascript": 17926
+      },
+      "names": [],
+      "idHints": [],
+      "runtime": [
+        "@openmrs/esm-laboratory-app",
+        "main"
+      ],
+      "files": [
+        "676.js"
+      ],
+      "auxiliaryFiles": [
+        "676.js.map"
+      ],
+      "hash": "2a8a8e0c796bb4c3",
+      "childrenByOrder": {}
+    },
+    {
+      "rendered": true,
+      "initial": false,
+      "entry": false,
+      "recorded": false,
+      "size": 602,
+      "sizes": {
+        "javascript": 602
+      },
+      "names": [],
+      "idHints": [],
+      "runtime": [
+        "@openmrs/esm-laboratory-app",
+        "main"
+      ],
+      "files": [
+        "684.js"
+      ],
+      "auxiliaryFiles": [
+        "684.js.map"
+      ],
+      "hash": "e83b783c1df5be06",
+      "childrenByOrder": {}
+    },
+    {
+      "rendered": true,
+      "initial": false,
+      "entry": false,
+      "recorded": false,
+      "size": 645,
+      "sizes": {
+        "javascript": 645
+      },
+      "names": [],
+      "idHints": [],
+      "runtime": [
+        "@openmrs/esm-laboratory-app",
+        "main"
+      ],
+      "files": [
+        "708.js"
+      ],
+      "auxiliaryFiles": [
+        "708.js.map"
+      ],
+      "hash": "da310e78fbb4fac6",
+      "childrenByOrder": {}
+    },
+    {
+      "rendered": true,
+      "initial": false,
+      "entry": false,
+      "recorded": false,
+      "size": 2189,
+      "sizes": {
+        "javascript": 2189
+      },
+      "names": [],
+      "idHints": [],
+      "runtime": [
+        "@openmrs/esm-laboratory-app",
+        "main"
+      ],
+      "files": [
+        "720.js"
+      ],
+      "auxiliaryFiles": [],
+      "hash": "abff187f979c8b6f",
+      "childrenByOrder": {}
+    },
+    {
+      "rendered": true,
+      "initial": false,
+      "entry": false,
+      "recorded": false,
+      "size": 13964,
+      "sizes": {
+        "javascript": 13964
+      },
+      "names": [],
+      "idHints": [],
+      "runtime": [
+        "@openmrs/esm-laboratory-app",
+        "main"
+      ],
+      "files": [
+        "724.js"
+      ],
+      "auxiliaryFiles": [
+        "724.js.map"
+      ],
+      "hash": "2b7d5d9de157a38c",
+      "childrenByOrder": {}
+    },
+    {
+      "rendered": true,
+      "initial": false,
+      "entry": false,
+      "recorded": false,
+      "reason": "reused as split chunk (cache group: defaultVendors)",
+      "size": 3531090,
+      "sizes": {
+        "javascript": 3531090
+      },
+      "names": [],
+      "idHints": [
+        "vendors"
+      ],
+      "runtime": [
+        "@openmrs/esm-laboratory-app",
+        "main"
+      ],
+      "files": [
+        "728.js"
+      ],
+      "auxiliaryFiles": [
+        "728.js.map"
+      ],
+      "hash": "c2df6dd350a5ed4e",
+      "childrenByOrder": {}
+    },
+    {
+      "rendered": true,
+      "initial": false,
+      "entry": false,
+      "recorded": false,
+      "size": 2189,
+      "sizes": {
+        "javascript": 2189
+      },
+      "names": [],
+      "idHints": [],
+      "runtime": [
+        "@openmrs/esm-laboratory-app",
+        "main"
+      ],
+      "files": [
+        "816.js"
+      ],
+      "auxiliaryFiles": [],
+      "hash": "d1b2958683197a5e",
+      "childrenByOrder": {}
+    },
+    {
+      "rendered": true,
+      "initial": false,
+      "entry": false,
+      "recorded": false,
+      "size": 2186,
+      "sizes": {
+        "javascript": 2186
+      },
+      "names": [],
+      "idHints": [],
+      "runtime": [
+        "@openmrs/esm-laboratory-app",
+        "main"
+      ],
+      "files": [
+        "832.js"
+      ],
+      "auxiliaryFiles": [],
+      "hash": "a99f3625bbc8a2e8",
+      "childrenByOrder": {}
+    },
+    {
+      "rendered": true,
+      "initial": false,
+      "entry": false,
+      "recorded": false,
+      "size": 8171,
+      "sizes": {
+        "javascript": 8171
+      },
+      "names": [],
+      "idHints": [],
+      "runtime": [
+        "@openmrs/esm-laboratory-app",
+        "main"
+      ],
+      "files": [
+        "956.js"
+      ],
+      "auxiliaryFiles": [
+        "956.js.map"
+      ],
+      "hash": "78261d98c82c9e07",
+      "childrenByOrder": {}
+    },
+    {
+      "rendered": true,
+      "initial": false,
+      "entry": false,
+      "recorded": false,
+      "reason": "split chunk (cache group: default)",
+      "size": 138078,
+      "sizes": {
+        "javascript": 138036,
+        "consume-shared": 42
+      },
+      "names": [],
+      "idHints": [],
+      "runtime": [
+        "@openmrs/esm-laboratory-app",
+        "main"
+      ],
+      "files": [
+        "984.js"
+      ],
+      "auxiliaryFiles": [
+        "984.js.map"
+      ],
+      "hash": "e7dd1483982304dc",
+      "childrenByOrder": {}
+    }
+  ]
+}

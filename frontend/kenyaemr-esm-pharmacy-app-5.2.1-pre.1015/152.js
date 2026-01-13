@@ -1,0 +1,1 @@
+"use strict";(globalThis.webpackChunk_kenyaemr_esm_pharmacy_app=globalThis.webpackChunk_kenyaemr_esm_pharmacy_app||[]).push([[152,303],{2303:(a,e,l)=>{l.r(e),l.d(e,{default:()=>i,immutable:()=>c});var r=l(3255),t=l(3325);const c=a=>(e,l,r)=>(r.revalidateOnFocus=!1,r.revalidateIfStale=!1,r.revalidateOnReconnect=!1,a(e,l,r)),i=(0,t.withMiddleware)(r.ZP,c)}}]);

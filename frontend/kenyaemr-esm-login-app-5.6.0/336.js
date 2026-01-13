@@ -1,0 +1,1 @@
+"use strict";(globalThis.webpackChunk_kenyaemr_esm_login_app=globalThis.webpackChunk_kenyaemr_esm_login_app||[]).push([[336],{5336:e=>{e.exports=JSON.parse('{"login":"लॉग इन","password":"पासवर्ड","username":"उपयोगकर्ता नाम"}')}}]);

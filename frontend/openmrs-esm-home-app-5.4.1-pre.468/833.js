@@ -1,0 +1,1 @@
+"use strict";(globalThis.webpackChunk_openmrs_esm_home_app=globalThis.webpackChunk_openmrs_esm_home_app||[]).push([[833],{5833:e=>{e.exports=JSON.parse('{"home":"בית","homepageIllustration":"Homepage illustration"}')}}]);
